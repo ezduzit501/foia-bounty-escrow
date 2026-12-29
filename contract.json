@@ -1,0 +1,10 @@
+{
+  "slug": "foia-bounty-escrow",
+  "contractId": "CAUOHUHOTFDBRQ55DUJZMH5IOJFBPRRR6NFJ5YJP4N3ID23W5SZUTBU5",
+  "uploadTx": "e6107a1eb4276ac201ce3c9463f7f5cd12fed21f0c1d185139987b9d9eba9d5d",
+  "deployTx": "5a8c0b082d8117494fa89dc21f7c9325102ccbdeb2592e9fb006669b20439151",
+  "network": "Stellar testnet",
+  "depositTx": "f47444eab85dcf3c9221a287db04e5517961a05f43414407c445850ad8166faa",
+  "releaseTx": "49b0207f047b8b3fc42a3d846a9cb2f60eb50bc0a6ced508727080b65d4c2048",
+  "receipts": 1
+}
