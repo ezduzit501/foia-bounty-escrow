@@ -1,3 +1,9 @@
+> **The judged FOIA Bounty Escrow build is Sunshine Escrow: https://github.com/ezduzit501/sunshine-escrow.**
+> It has the full contract (open a request, pledge, deliver, confirm, refund if unanswered), 20 tests,
+> a deploy script and the web app at https://sunshine-escrow.vercel.app. This repo holds the first
+> 48-line prototype and its testnet record (`contract.json`), kept for transparency only. Its refund
+> pays the last sender, which is one reason it was replaced.
+
 # FOIA Bounty Escrow
 
 <img src="media-generation-logo-pro-0-7ecd6ecf-0da8-4c0b-9f8a-574f185046c7.webp" alt="FOIA Bounty Escrow logo" width="180">
